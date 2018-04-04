@@ -13,3 +13,6 @@ Think like a smart contract is an account controlled by a code. The code provide
 
 Let’s write basic smart contract code in Action. 
 
+
+
+
